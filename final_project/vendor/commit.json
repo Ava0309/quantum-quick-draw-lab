@@ -1,0 +1,173 @@
+{
+  "sha": "9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+  "node_id": "C_kwDOFR9IgdoAKDkwOTExODllMTk4Y2I5ZDUwYzVlOTM4YjIyNGExN2JjZmIyYzE0Zjk",
+  "commit": {
+    "author": {
+      "name": "takh04",
+      "email": "takh0404@gmail.com",
+      "date": "2025-05-22T07:19:43Z"
+    },
+    "committer": {
+      "name": "takh04",
+      "email": "takh0404@gmail.com",
+      "date": "2025-05-22T07:19:43Z"
+    },
+    "message": "cleanup",
+    "tree": {
+      "sha": "f65151d8abf5a8b29bac410fa55aaca95ad0e10e",
+      "url": "https://api.github.com/repos/takh04/QCNN/git/trees/f65151d8abf5a8b29bac410fa55aaca95ad0e10e"
+    },
+    "url": "https://api.github.com/repos/takh04/QCNN/git/commits/9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/takh04/QCNN/commits/9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+  "html_url": "https://github.com/takh04/QCNN/commit/9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+  "comments_url": "https://api.github.com/repos/takh04/QCNN/commits/9091189e198cb9d50c5e938b224a17bcfb2c14f9/comments",
+  "author": {
+    "login": "takh04",
+    "id": 73452842,
+    "node_id": "MDQ6VXNlcjczNDUyODQy",
+    "avatar_url": "https://avatars.githubusercontent.com/u/73452842?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/takh04",
+    "html_url": "https://github.com/takh04",
+    "followers_url": "https://api.github.com/users/takh04/followers",
+    "following_url": "https://api.github.com/users/takh04/following{/other_user}",
+    "gists_url": "https://api.github.com/users/takh04/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/takh04/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/takh04/subscriptions",
+    "organizations_url": "https://api.github.com/users/takh04/orgs",
+    "repos_url": "https://api.github.com/users/takh04/repos",
+    "events_url": "https://api.github.com/users/takh04/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/takh04/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "takh04",
+    "id": 73452842,
+    "node_id": "MDQ6VXNlcjczNDUyODQy",
+    "avatar_url": "https://avatars.githubusercontent.com/u/73452842?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/takh04",
+    "html_url": "https://github.com/takh04",
+    "followers_url": "https://api.github.com/users/takh04/followers",
+    "following_url": "https://api.github.com/users/takh04/following{/other_user}",
+    "gists_url": "https://api.github.com/users/takh04/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/takh04/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/takh04/subscriptions",
+    "organizations_url": "https://api.github.com/users/takh04/orgs",
+    "repos_url": "https://api.github.com/users/takh04/repos",
+    "events_url": "https://api.github.com/users/takh04/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/takh04/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "url": "https://api.github.com/repos/takh04/QCNN/commits/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "html_url": "https://github.com/takh04/QCNN/commit/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac"
+    }
+  ],
+  "stats": {
+    "total": 46,
+    "additions": 3,
+    "deletions": 43
+  },
+  "files": [
+    {
+      "sha": "2b2ab70f85c7ae1553f54ddb44a22fda84606311",
+      "filename": ".gitignore",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "blob_url": "https://github.com/takh04/QCNN/blob/9091189e198cb9d50c5e938b224a17bcfb2c14f9/.gitignore",
+      "raw_url": "https://github.com/takh04/QCNN/raw/9091189e198cb9d50c5e938b224a17bcfb2c14f9/.gitignore",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.gitignore?ref=9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+      "patch": "@@ -127,3 +127,6 @@ dmypy.json\n \n # Pyre type checker\n .pyre/\n+\n+# JetBrains IDE settings\n+.idea/"
+    },
+    {
+      "sha": "73f69e0958611ac6e00bde95641f6699030ad235",
+      "filename": ".idea/.gitignore",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 8,
+      "changes": 8,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2F.gitignore",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2F.gitignore",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2F.gitignore?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,8 +0,0 @@\n-# Default ignored files\n-/shelf/\n-/workspace.xml\n-# Datasource local storage ignored files\n-/dataSources/\n-/dataSources.local.xml\n-# Editor-based HTTP Client requests\n-/httpRequests/"
+    },
+    {
+      "sha": "8dc09e5476bcb840206461450ae44f23421d964a",
+      "filename": ".idea/QOSF_project.iml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 11,
+      "changes": 11,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2FQOSF_project.iml",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2FQOSF_project.iml",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2FQOSF_project.iml?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,11 +0,0 @@\n-<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n-<module type=\"PYTHON_MODULE\" version=\"4\">\n-  <component name=\"NewModuleRootManager\">\n-    <content url=\"file://$MODULE_DIR$\" />\n-    <orderEntry type=\"inheritedJdk\" />\n-    <orderEntry type=\"sourceFolder\" forTests=\"false\" />\n-  </component>\n-  <component name=\"TestRunnerService\">\n-    <option name=\"PROJECT_TEST_RUNNER\" value=\"pytest\" />\n-  </component>\n-</module>\n\\ No newline at end of file"
+    },
+    {
+      "sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "filename": ".idea/inspectionProfiles/profiles_settings.xml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 6,
+      "changes": 6,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2FinspectionProfiles%2Fprofiles_settings.xml",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2FinspectionProfiles%2Fprofiles_settings.xml",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2FinspectionProfiles%2Fprofiles_settings.xml?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,6 +0,0 @@\n-<component name=\"InspectionProjectProfileManager\">\n-  <settings>\n-    <option name=\"USE_PROJECT_PROFILE\" value=\"false\" />\n-    <version value=\"1.0\" />\n-  </settings>\n-</component>\n\\ No newline at end of file"
+    },
+    {
+      "sha": "cf681f2b7e81d1e7a2f26f0d332326bb3b20dec7",
+      "filename": ".idea/misc.xml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 4,
+      "changes": 4,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fmisc.xml",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fmisc.xml",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2Fmisc.xml?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,4 +0,0 @@\n-<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n-<project version=\"4\">\n-  <component name=\"ProjectRootManager\" version=\"2\" project-jdk-name=\"Python 3.7 (QC)\" project-jdk-type=\"Python SDK\" />\n-</project>\n\\ No newline at end of file"
+    },
+    {
+      "sha": "856233645ef38be5df4e57516eaa2ffae4db3963",
+      "filename": ".idea/modules.xml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 8,
+      "changes": 8,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fmodules.xml",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fmodules.xml",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2Fmodules.xml?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,8 +0,0 @@\n-<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n-<project version=\"4\">\n-  <component name=\"ProjectModuleManager\">\n-    <modules>\n-      <module fileurl=\"file://$PROJECT_DIR$/.idea/QOSF_project.iml\" filepath=\"$PROJECT_DIR$/.idea/QOSF_project.iml\" />\n-    </modules>\n-  </component>\n-</project>\n\\ No newline at end of file"
+    },
+    {
+      "sha": "94a25f7f4cb416c083d265558da75d457237d671",
+      "filename": ".idea/vcs.xml",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 6,
+      "changes": 6,
+      "blob_url": "https://github.com/takh04/QCNN/blob/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fvcs.xml",
+      "raw_url": "https://github.com/takh04/QCNN/raw/4d0c2c2d9eeb163682908a2d7e81fc13fc73adac/.idea%2Fvcs.xml",
+      "contents_url": "https://api.github.com/repos/takh04/QCNN/contents/.idea%2Fvcs.xml?ref=4d0c2c2d9eeb163682908a2d7e81fc13fc73adac",
+      "patch": "@@ -1,6 +0,0 @@\n-<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n-<project version=\"4\">\n-  <component name=\"VcsDirectoryMappings\">\n-    <mapping directory=\"$PROJECT_DIR$\" vcs=\"Git\" />\n-  </component>\n-</project>\n\\ No newline at end of file"
+    }
+  ]
+}

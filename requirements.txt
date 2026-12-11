@@ -1,0 +1,4 @@
+torch==2.15.0
+pennylane==0.45.1
+numpy==2.4.6
+pytest==9.2.0
