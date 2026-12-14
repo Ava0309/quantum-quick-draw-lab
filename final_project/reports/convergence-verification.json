@@ -1,0 +1,50 @@
+{
+  "runs": [
+    "cnn-n100-s17",
+    "cnn-n100-s29",
+    "cnn-n100-s43",
+    "qcnn-n100-s17",
+    "qcnn-n100-s29",
+    "qcnn-n100-s43"
+  ],
+  "first_20_exact": true,
+  "original_files_unchanged": 90,
+  "sha256": {
+    "cnn-n100-s17": {
+      "config.json": "45d0b0f64e286b04877763bb16f242c566ec15693b06aa2ed9e329735f81cc9c",
+      "history.json": "09bdfe5c8563bce516e66274f28a7d6da7801cfe2ce299df924a7bdda0545959",
+      "validation.json": "25714735c28b365f98a2f4861ef1b1038fe69a9a3ff50f2665b2cdbb477f3c06",
+      "best.pt": "584038eebbeeda6899b2ef01c68c7728718c9d63f5515cb3f4afb51b11736623"
+    },
+    "cnn-n100-s29": {
+      "config.json": "9d57e1f45c744cec3d236d30aa9063071e8f27a0a8dc40b0c18274ce16d1cac5",
+      "history.json": "d45b49b2f592ae4018b3216809c3d978a5ab92538f5ca070ee6a6a33c0e95fa0",
+      "validation.json": "2154a6ddaa4e8e170f77427ba0a1785e95d2cec73047c6c122014ade420c4a88",
+      "best.pt": "bc51e96841fa134e36d2f28a504cc4c366ae9bd38072d11a254d87152d7a3f55"
+    },
+    "cnn-n100-s43": {
+      "config.json": "204b293e42e484749f74ad9370ef7d44e4c17e253e8e8a6db67d4b18a6f6164b",
+      "history.json": "878e4871addbafe28237e7853836f11d5dc5fb312dbae3d990636a6876067f25",
+      "validation.json": "60e976f8ba6bb91c2ea1286d974430c84d02b9aba356aab566ad4b068bed5f71",
+      "best.pt": "0a117dad2edb4f0a168b9d781fcbc0a82a9a4a9ca57368b8bedc4855d559a16b"
+    },
+    "qcnn-n100-s17": {
+      "config.json": "2d3cbe9b745924e8442df3469ef6f0888484f3a7616388267e64ed53940ca9ad",
+      "history.json": "c87836f6da3d21fbfd3520922c79776b128ddda67895febbde9fd37619190a2c",
+      "validation.json": "d51cbe57d2fcf2d6e4c21fd36edac6c988c850a9015ad401b65bc4a2982e74c1",
+      "best.pt": "6915db2413d9bbd8312d4c942006bb46096375315382750192ccb3745ee20a32"
+    },
+    "qcnn-n100-s29": {
+      "config.json": "1d2f3da5de04c86509336e5c37616e7cb43d8b8fb990e4ed056871862f8dce2f",
+      "history.json": "899f20e9f5a23c59166f0ae6f5ed077426062abcdfdedfc402bdfe90155b90d3",
+      "validation.json": "bc2c7f26d4b32a211d2204298b4bb0204e1ade47af06d51f42637653413f208e",
+      "best.pt": "7dae9e6dd83c73f57053eb0ae1a4407b9003d557783a0e91e46bddf7ae1cfd0a"
+    },
+    "qcnn-n100-s43": {
+      "config.json": "8fac290908276af446a0e4dd29c3c56eaa015ab578b2147cf14484aeca4d0166",
+      "history.json": "809454cc5fe11490084cef085dbd56d2aaf136719241cab34eb15378b95e64f4",
+      "validation.json": "09c3459a33fa5c7e2e9a6576d8debe77b701b4915283ddb330083ada3171aa2b",
+      "best.pt": "f2e72b5d23b60b3dbde5447bc393c59858a383d7ce1ac63e2e9bea9e0aa4283d"
+    }
+  }
+}

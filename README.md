@@ -37,7 +37,7 @@ python -m final_project.evaluate_test --run final_project/runs/cnn-n100-s17
 python -m final_project.summarize
 ```
 
-## 獨立補充收斂實驗（尚未執行）
+## 獨立補充收斂實驗（六組已完成）
 
 六組CNN/QCNN、n100、seeds17/29/43，重新同seed初始化、同shuffle、同loss，100epochs。只使用train/validation；不得與原18組混算，不取代原checkpoint或Demo。輸出 final_project/convergence_runs，既有目錄拒絕覆蓋，不支援續跑。
 
@@ -62,3 +62,5 @@ python -m pytest -q final_project -k 'not one_step'
 ```
 
 此指令排除舊的訓練step smoke，部分依本機smoke檔案的測試可能skip。審查用raw vector重建腳本另需原本raw資料，不是訓練／Demo依賴。最新驗收紀錄見 final_project/reports/audit02-validation.md。
+
+六組收斂結果已由使用者執行完成，前20epochs精確重現原紀錄。見 [收斂驗收報告](final_project/reports/convergence-completion.md)；已存在輸出請勿重跑。這些補充結果不取代正式18組或Demo checkpoint。
