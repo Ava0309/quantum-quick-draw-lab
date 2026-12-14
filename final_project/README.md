@@ -79,7 +79,7 @@ CNN沿用舊有4、8 channels與兩次average pooling，僅把Linear(128,4)改�
 
 只載入既有 `data/formal/train.npz` 與 `val.npz`，篩選原標籤0(apple)、2(star)，並將star映射為1，取完成度索引-1。依既有原畫身份保留split，沒有重新render或下載。每個seed依類別打亂後取前N，形成25⊂100⊂200巢狀子集。validation每類100張。
 
-本版loader拒絕test；未提供自動測試集評估，以免在訓練完成前使用它。既有test身份仍保留不動，且它曾用於歷史研究，不能稱為全新未見資料。後續若需要最終test評估，應另行明確決定，現在的evaluate只做validation。
+本版loader拒絕test；另設 evaluate_test 明確執行最終評估。既有test身份仍保留不動，且它曾用於歷史研究，不能稱為全新未見資料。後續若需要最終test評估，應另行明確決定，現在的evaluate只做validation。
 
 ## 驗證與執行
 
@@ -103,7 +103,7 @@ for model in qcnn cnn; do
 done; done; done
 ```
 
-輸出至final_project/runs/；保存config、資料hash/IDs、逐epoch紀錄、best.pt及validation逐張機率。為簡化不提供epoch續跑；已存在目錄會拒絕覆蓋。這組budget是明示的操作設定，不是已最佳化配方。訓練CLI已提供但未做真實資料端到端執行。本輪不開發展示介面。
+輸出至final_project/runs/；保存config、資料hash/IDs、逐epoch紀錄、best.pt及validation逐張機率。為簡化不提供epoch續跑；已存在目錄會拒絕覆蓋。這組budget是明示的操作設定，不是已最佳化配方。訓練 CLI 已完成最小真實資料 smoke。新增展示介面見下節。
 
 ## 安裝
 
@@ -114,3 +114,43 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 資料已隨 repository 附上，無需上層專案。test 僅封存；現有評估入口只評估 validation。
+
+## 後續工作流程
+
+從 repository 根目錄執行，先 `pip install -r requirements.txt`。
+
+```bash
+# 真實資料 smoke：各類一張 training / validation；每個模型一次一個 epoch
+python -m final_project.train --model cnn --n 25 --seed 17 --epochs 1 --smoke
+python -m final_project.train --model qcnn --n 25 --seed 17 --epochs 1 --smoke
+# 正式結果彙整（無正式結果時不生成圖表）
+python -m final_project.summarize
+# 完成訓練、凍結選模後才執行；本次未執行
+python -m final_project.evaluate_test --run final_project/runs/qcnn-n25-s17
+# Demo；未指定模型也可啟動並顯示缺少模型提示
+python -m final_project.demo --cnn-run final_project/runs/cnn-n25-s17 --qcnn-run final_project/runs/qcnn-n25-s17
+```
+
+Smoke 輸出在 `final_project/smoke_runs/`，正式名稱不受影響，既有目錄拒絕覆寫。每個 smoke 僅兩張真實 training、兩張 validation；數值不能作為模型效能結論。
+
+彙整只讀完整正式 run 的 validation 結果，產生每個 run 的 training/validation NLL 曲線、validation confusion matrix、runs.csv、summary.csv 與資料量比較圖。標準差採樣本標準差 ddof=1；不足三個 seeds 明確標示，三 seed 比較圖只納入完整 17/29/43 組。Test 評估只載入 validation 選出的 best.pt，不訓練、不選 epoch，保存 checkpoint/data SHA256，拒絕覆寫 test.json 及 smoke checkpoint。
+
+Demo 使用 [Gradio Sketchpad](https://gradio.app/docs/gradio/imageeditor)，白底黑筆，畫完才辨識。空白畫布不送模型。依筆畫 bounding box 等比例置中，採與資料相同的座標映射 `(position-center)/span*12+7.5`、64→16 LANCZOS 及 L2 normalization。畫布為 raster，原始資料為 vector；額外 raster affine resampling 與筆寬差異無法逐像素等同，這是展示的 domain shift，未改動訓練資料。只載入完成的正式 checkpoint，不用隨機模型或 smoke 模型假冒。
+
+此次驗證使用既有 Python 環境及另裝 UI/plot 依賴；尚未驗證全新環境安裝。原始電路與 CNN 架構保持不變。`reports/tests.txt` 為先前版本紀錄；本輪結果見 `reports/workflow-validation.md`。
+
+## QD-FINAL-02：最終評估與上台展示
+
+18 組正式訓練已完成，`final_project/runs/` 包含 config、20 epochs history、validation、固定 best.pt 及 test.json。測試使用既有 Apple/Star 各100張；曾用於歷史版本研究，不能宣稱是全新、從未接觸的測試集。沒有依 test 結果重新選模或調參。
+
+各組 accuracy、NLL、confusion matrix 見 `final_project/reports/test-results.csv`；逐張 ID、標籤與兩類機率見各 run 的 test.json。Confusion matrix 列為真實標籤、欄為預測，順序 Apple、Star。
+
+Demo 預設固定 `cnn-n100-s17` 與 `qcnn-n100-s17`，此選擇在 test 評估前指定。啟動：
+
+```bash
+python -m final_project.demo
+```
+
+開啟 Terminal 顯示的 localhost 網址。黑筆白底繪圖後按「辨識」，顯示實際16×16模型輸入與兩模型機率；「清除畫布」重設輸入及結果。模型輸入已 L2 normalized，預覽是該陣列的灰階顯示，不是另一套前處理。畫布 raster 與原資料 vector 的筆寬／抗鋸齒差異仍存在。
+
+驗證：18 組 checkpoint 重載、來源資料逐元素及 ID 核對、checkpoint 未變動；Gradio localhost API 成功回傳16×16預覽及兩模型機率。API驗證不等同完整人工瀏覽器點擊測試。沒有新增訓練。結果與 checkpoint 直接由 Git 保存，檔案大小無需 LFS。

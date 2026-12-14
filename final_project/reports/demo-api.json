@@ -1,0 +1,30 @@
+[
+  "/private/var/folders/dc/9bpkht1s7_gcb4rw7ps74r800000gn/T/gradio/599f3c80789167796b3ca2ec4116fac9d0294c706bd710e8ebd2a7f4d40e57bd/image.webp",
+  {
+    "label": "Apple",
+    "confidences": [
+      {
+        "label": "Apple",
+        "confidence": 0.9975605180551613
+      },
+      {
+        "label": "Star",
+        "confidence": 0.002439481944838667
+      }
+    ]
+  },
+  {
+    "label": "Apple",
+    "confidences": [
+      {
+        "label": "Apple",
+        "confidence": 0.5969762174274719
+      },
+      {
+        "label": "Star",
+        "confidence": 0.4030237825725284
+      }
+    ]
+  },
+  "辨識完成"
+]

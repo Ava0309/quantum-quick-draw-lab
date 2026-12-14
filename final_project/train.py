@@ -11,13 +11,19 @@ def evaluate(model,x,y):
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--model',choices=['qcnn','cnn'],required=True);ap.add_argument('--n',type=int,choices=[25,100,200],required=True)
-    ap.add_argument('--seed',type=int,choices=[17,29,43],required=True);ap.add_argument('--epochs',type=int,default=20);a=ap.parse_args()
+    ap.add_argument('--seed',type=int,choices=[17,29,43],required=True);ap.add_argument('--epochs',type=int,default=20);ap.add_argument('--smoke',action='store_true');a=ap.parse_args()
     if a.epochs<1:ap.error('epochs must be positive')
-    out=ROOT/f'final_project/runs/{a.model}-n{a.n}-s{a.seed}'
+    out=ROOT/f"final_project/{'smoke_runs' if a.smoke else 'runs'}/{a.model}-n{a.n}-s{a.seed}"
+    if a.smoke and a.epochs!=1:ap.error('smoke requires --epochs 1')
     if out.exists():raise ValueError('Output already exists; will not overwrite prior results')
     torch.set_num_threads(1);torch.set_default_dtype(torch.float64);torch.manual_seed(a.seed)
     torch.use_deterministic_algorithms(True)
-    x,y,ids=load('train',a.n,a.seed);vx,vy,vid=load('val');out.mkdir(parents=True)
+    x,y,ids=load('train',a.n,a.seed);vx,vy,vid=load('val');
+    if a.smoke:
+        x,y,ids=x[[0,a.n]],y[[0,a.n]],ids[[0,a.n]]
+        vi=torch.tensor([int((vy==c).nonzero()[0]) for c in (0,1)])
+        vx,vy,vid=vx[vi],vy[vi],vid[vi.numpy()]
+    out.mkdir(parents=True)
     model=(QCNN() if a.model=='qcnn' else CNN()).double();opt=torch.optim.Adam(model.parameters(),lr=.01)
     config={**vars(a),'lr':.01,'batch':32,'optimizer':'Adam','dtype':'float64','training_ids':ids.tolist(),
         'torch':torch.__version__,'data_sha256':{s:hashlib.sha256((ROOT/f'data/formal/{s}.npz').read_bytes()).hexdigest() for s in ['train','val']}}

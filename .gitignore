@@ -1,5 +1,9 @@
 __pycache__/
 .pytest_cache/
 .venv/
-final_project/runs/
 .DS_Store
+
+final_project/smoke_runs/
+summary/
+
+.verify-deps/
