@@ -7,3 +7,6 @@ final_project/smoke_runs/
 summary/
 
 .verify-deps/
+
+final_project/convergence_runs/
+install.log

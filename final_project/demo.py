@@ -50,7 +50,7 @@ def main():
         return x[0].numpy(),*outputs,'；'.join(status) or '辨識完成'
     with gr.Blocks() as app:
         gr.Markdown('## Apple / Star\n黑筆白底，畫完後按辨識。\n'+'\n'.join(messages))
-        canvas=gr.Sketchpad(value=np.full((256,256,3),255,dtype=np.uint8),type='numpy',image_mode='RGB',canvas_size=(256,256),brush=gr.Brush(colors=['#000000'],color_mode='fixed',default_size=8))
+        canvas=gr.Sketchpad(value=np.full((256,256,3),255,dtype=np.uint8),type='numpy',image_mode='RGB',canvas_size=(256,256),brush=gr.Brush(colors=['#000000'],color_mode='fixed',default_size=2))
         choice=gr.Radio(['CNN','QCNN','兩者比較'],value='兩者比較')
         preview=gr.Image(label='實際 16×16 L2 模型輸入',type='numpy');clear=gr.Button('清除畫布');button=gr.Button('辨識');cnn=gr.Label(label='CNN');qcnn=gr.Label(label='QCNN');status=gr.Textbox(label='狀態')
         clear.click(lambda:(np.full((256,256,3),255,dtype=np.uint8),None,None,None,''),outputs=[canvas,preview,cnn,qcnn,status]);button.click(predict,[canvas,choice],[preview,cnn,qcnn,status],api_name='predict')
