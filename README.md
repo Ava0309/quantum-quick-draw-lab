@@ -154,3 +154,7 @@ python -m final_project.demo
 開啟 Terminal 顯示的 localhost 網址。黑筆白底繪圖後按「辨識」，顯示實際16×16模型輸入與兩模型機率；「清除畫布」重設輸入及結果。模型輸入已 L2 normalized，預覽是該陣列的灰階顯示，不是另一套前處理。畫布 raster 與原資料 vector 的筆寬／抗鋸齒差異仍存在。
 
 驗證：18 組 checkpoint 重載、來源資料逐元素及 ID 核對、checkpoint 未變動；Gradio localhost API 成功回傳16×16預覽及兩模型機率。API驗證不等同完整人工瀏覽器點擊測試。沒有新增訓練。結果與 checkpoint 直接由 Git 保存，檔案大小無需 LFS。
+
+## 獨立審查（目前狀態）
+
+18組訓練與最終評估已完成；早期章節的「未執行」為開發歷史。詳見 [獨立審查](final_project/reports/independent-audit.md) 與 training 解析度圖。QCNN24為名義參數，有效維度至多23；保留原作者電路。Demo筆刷半徑明示8px，建議繪圖長邊約192px。尚未完成完整人工現場驗收。

@@ -1,0 +1,110 @@
+[
+  {
+    "model": "cnn",
+    "n": 25,
+    "split": "validation",
+    "accuracy_mean": 0.91,
+    "accuracy_sd": 0.06144102863722255,
+    "nll_mean": 0.34353096071573624,
+    "nll_sd": 0.26025483716825953
+  },
+  {
+    "model": "cnn",
+    "n": 25,
+    "split": "test",
+    "accuracy_mean": 0.9116666666666666,
+    "accuracy_sd": 0.08386497083606084,
+    "nll_mean": 0.33244836022708185,
+    "nll_sd": 0.27269572518109536
+  },
+  {
+    "model": "cnn",
+    "n": 100,
+    "split": "validation",
+    "accuracy_mean": 0.9733333333333333,
+    "accuracy_sd": 0.00763762615825974,
+    "nll_mean": 0.09470477699196557,
+    "nll_sd": 0.027438444159463716
+  },
+  {
+    "model": "cnn",
+    "n": 100,
+    "split": "test",
+    "accuracy_mean": 0.9666666666666667,
+    "accuracy_sd": 0.0028867513459481316,
+    "nll_mean": 0.10510042516391148,
+    "nll_sd": 0.02126502426907657
+  },
+  {
+    "model": "cnn",
+    "n": 200,
+    "split": "validation",
+    "accuracy_mean": 0.975,
+    "accuracy_sd": 0.010000000000000009,
+    "nll_mean": 0.0934277815120738,
+    "nll_sd": 0.03363159944287054
+  },
+  {
+    "model": "cnn",
+    "n": 200,
+    "split": "test",
+    "accuracy_mean": 0.9666666666666667,
+    "accuracy_sd": 0.005773502691896262,
+    "nll_mean": 0.10928115826407003,
+    "nll_sd": 0.02852535187202593
+  },
+  {
+    "model": "qcnn",
+    "n": 25,
+    "split": "validation",
+    "accuracy_mean": 0.8450000000000001,
+    "accuracy_sd": 0.04444097208657792,
+    "nll_mean": 0.6064349384336194,
+    "nll_sd": 0.008807516172901259
+  },
+  {
+    "model": "qcnn",
+    "n": 25,
+    "split": "test",
+    "accuracy_mean": 0.8250000000000001,
+    "accuracy_sd": 0.04769696007084726,
+    "nll_mean": 0.612442565308939,
+    "nll_sd": 0.012605713782765574
+  },
+  {
+    "model": "qcnn",
+    "n": 100,
+    "split": "validation",
+    "accuracy_mean": 0.9249999999999999,
+    "accuracy_sd": 0.008660254037844393,
+    "nll_mean": 0.53799611004672,
+    "nll_sd": 0.03407934857276284
+  },
+  {
+    "model": "qcnn",
+    "n": 100,
+    "split": "test",
+    "accuracy_mean": 0.9433333333333334,
+    "accuracy_sd": 0.010408329997330629,
+    "nll_mean": 0.5437324013591854,
+    "nll_sd": 0.03038941010921563
+  },
+  {
+    "model": "qcnn",
+    "n": 200,
+    "split": "validation",
+    "accuracy_mean": 0.915,
+    "accuracy_sd": 0.05678908345800272,
+    "nll_mean": 0.5141459839700419,
+    "nll_sd": 0.016736175061818022
+  },
+  {
+    "model": "qcnn",
+    "n": 200,
+    "split": "test",
+    "accuracy_mean": 0.8999999999999999,
+    "accuracy_sd": 0.07088723439378915,
+    "nll_mean": 0.5197339543032337,
+    "nll_sd": 0.01706745270031472
+  }
+]

@@ -30,3 +30,6 @@ def test_summary_fixture(tmp_path,monkeypatch):
     out=tmp_path/'out';monkeypatch.setattr(sys,'argv',['summary','--runs',str(tmp_path/'runs'),'--out',str(out)]);main()
     assert (out/'runs.csv').exists() and (out/'fixture-confusion.png').exists()
     assert 'False' in (out/'summary.csv').read_text()
+
+def test_empty_editor_payload():
+    with pytest.raises(ValueError):preprocess({'composite':None})
