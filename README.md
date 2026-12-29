@@ -7,6 +7,7 @@
 ```text
 Quantum_Quick_Draw/
   main.py              資料讀取、模型、訓練與選擇性測試
+  plot.py              重畫報告圖 1 至圖 5
   demo.py              手繪辨識介面
   requirements.txt
   README.md
@@ -39,6 +40,15 @@ python3.11 -m venv .venv
 ```
 
 如果資料夾不在目前位置，先在Terminal輸入 `cd `，再拖曳本資料夾至視窗取得位置。
+
+## 重畫報告圖片
+
+安裝 requirements.txt 後，在專案根目錄執行：
+
+- Windows：`.\.venv\Scripts\python.exe plot.py`
+- macOS：`.venv/bin/python plot.py`
+
+五張 PNG 會存到 `figures/`。圖 1 讀取 train.npz，圖 2、3 依 main.py 的量子閘與配對順序繪製示意圖，圖 4、5 使用 results 內的 test-results.csv 與 milestones.csv。重跑只會更新同名圖片，不會訓練模型或讀取測試集。缺少支援的中文字型時會使用英文標籤。
 
 ## 手繪辨識
 
