@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "Tak Hur",
+    "Leeseok Kim",
+    "Daniel K. Park"
+  ],
+  "repository": "https://github.com/takh04/QCNN",
+  "commit": "9091189e198cb9d50c5e938b224a17bcfb2c14f9",
+  "license": "Apache-2.0",
+  "sha256": {
+    "unitary.py": "dfe4fd9d11b293b2cb72a54a6fe7beb71bbb29b317292c1fbf631226815f94dc",
+    "LICENSE.md": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "QCNN_circuit.py": "20d51978fb8d5793cab3ac501baa83c791a0855bbbf48f43efbb07600c3b3690",
+    "Training.py": "bcd07c43464b63756d73fa9f3e8ac2a9cb3b2ceeb08ccd4853667c707d7461c4"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "data/train.npz": "726f8e91eca8670eb60362a2046bd9f8b107e40fc906f6bc9a071a20bbb1ae72",
+  "data/val.npz": "577db5ebe06f6ae853efbf582b1d2cdb914ed7a9c6adaeec26c65f269ed5bd8d",
+  "data/test.npz": "62b7af8dea769b281aaba34ca07e931559a4582d82fd3624065947c89886e7d1",
+  "weights/cnn.pt": "0ed72e7ca287abdf0c4340e0dc93436ee3c280886df6c624f6729e7a7519f4ab",
+  "weights/qcnn.pt": "f83bf2210a154ad85ce9de6934d75df9eab45fb88ca22582741a465198b70da8"
+}
