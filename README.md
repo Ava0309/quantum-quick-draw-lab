@@ -55,4 +55,3 @@ RUN_TEST = False
 - QCNN：[Hur、Kim、Park (2022)](https://arxiv.org/abs/2108.00661)，[原作者程式](https://github.com/takh04/QCNN)，Apache-2.0。保留原電路，加入PyTorch訓練及手繪介面；版本與修改說明見 `LICENSES/`。
 - 資料：[Google Quick Draw](https://github.com/googlecreativelab/quickdraw-dataset)，Google與繪圖貢獻者，CC BY 4.0。
 
-手繪畫布與資料集筆畫處理有差異；既有test曾用於歷史研究。本作業不主張量子優勢。
